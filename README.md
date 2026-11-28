@@ -5,40 +5,38 @@
 </p>
 
 # Hi there, I'm Max! 👋
-**Fullstack Developer | Student at Hexlet College**
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Internship%2FJunior-brightgreen?style=for-the-badge)
+**Junior Manual & Game QA Engineer | Student at Hexlet College**
 
-I am a passionate Fullstack Developer focused on building high-performance web applications with clean architecture and strict type safety. Currently polishing my portfolio and preparing for junior/internship roles.
+![Open to Work](https://shields.io)
 
----
+I am a Junior QA Engineer focused on web applications, REST APIs, databases, and game testing. Thanks to my full-stack development background at Hexlet College and hands-on experience building indie games, I understand how client-server architecture and game engines work under the hood — helping me localize bugs accurately and write clear, reproducible reports.
 
-### 🧰 Tech Stack & Tools
+### 🧰 QA Skills & Technical Stack
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Testing & QA Tools:**
+![Manual Testing](https://shields.io)
+![Postman](https://shields.io)
+![Swagger](https://shields.io)
+![Chrome DevTools](https://shields.io)
+![Git](https://shields.io)
 
----
+**Databases, APIs & Code Reading (for bug localization):**
+![PostgreSQL](https://shields.io)
+![REST API](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![C#](https://shields.io)
+![Unity](https://shields.io)
 
-### 🪚 Featured Projects
+### 🔍 Projects & QA Experience
 
-* **[The Mandela Catalogue — Fan Game](https://github.com/zxcmazokdyrak12/the-mandela-catalogue)** · [▶ Play on itch.io](https://spookytake.itch.io/the-mandela-catalogue) — A short first-person PSX-style analog horror game in Unity 6 (URP, C#). Three nights and the days between, each with its own mechanics: a threat system with counter-actions, hiding and noise meters, a working in-game laptop desktop, a custom PSX vertex-snapping shader with dithered post-processing, EN/RU localization and save slots.
-* **[Chainsaw Chat](https://github.com/zxcmazokdyrak12/chainsaw-chat)** — A highly stylized TypeScript Real-Time Chat inspired by Chainsaw Man. Features live audio streaming via WebSockets, reactive text effects, and strict type safety.
-* **[Vagabond Anime Tracker](https://github.com/zxcmazokdyrak12/vagabond-anime-tracker)** — An interactive web experience built around a warrior's path philosophy. Features raw SQL optimizations, robust Jikan API 3-step automatic retry framework, and custom ink-wash aesthetic UI.
-
----
+- **Vagabond Anime Tracker** — Web application (React, TypeScript, Express, PostgreSQL).
+  - *QA Focus:* Tested REST API endpoints, status codes, and error handling (including 3-step retry logic on external Jikan API failures); verified data integrity in PostgreSQL via SQL queries; tested responsive UI and EN/RU/JA localization.
+- **Chainsaw Chat** — Real-time web messenger (TypeScript, WebSockets, WebRTC, PWA).
+  - *QA Focus:* Tested real-time message delivery, WebSocket reconnection on network drops, media uploads (images, voice notes), push notifications, and cross-browser layout.
+- **The Mandela Catalogue — Fan Game** · [▶ Play on itch.io](https://itch.io) — First-person PSX-style horror game in Unity 6 (URP, C#).
+  - *QA Focus:* Full-cycle game testing — verified core gameplay loops, physics/colliders, AI threat triggers, save/load slots, audio/noise meters, EN/RU localization, and build stability across different configurations.
 
 ### 📫 Connect with me
 
