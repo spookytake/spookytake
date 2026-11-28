@@ -73,6 +73,12 @@ and write clear, reproducible bug reports that developers can act on right away.
   - Tested interactions & key items (key card, doors, phone), collisions and soft-lock scenarios
   - Checked performance and the dithering post-effect on low-end hardware (integrated GPU laptop)
 
+- **Whistle at Five** · [▶ Play on itch.io](https://spookytake.itch.io/whistle-at-five) — short PSX-style horror game made in 8 days for Growth Jam #0, theme "Nine to Five" (Unity, C#, WebGL)
+  - Tested the scripted intro sequence: timed events (16:58 → 17:00), interaction prompts, elevator ride, scene transitions
+  - Checked spatial audio: the whistle getting louder and clearer floor by floor, footstep sounds changing between stairwell and yard
+  - Tested the boss fight: enemy movement between cover points, the 6 escalating flashback sequences, subtitles timing
+  - Verified the WebGL build in different browsers before jam submission
+
 - **Unit tests for a shopping cart module** — Jest
   - Covered price formatting, pluralization, cart operations and discount logic
   - Applied boundary value analysis to quantity discount thresholds (2/3, 4/5, 9/10 items)
