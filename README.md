@@ -91,4 +91,4 @@ and write clear, reproducible bug reports that developers can act on right away.
 ### 📫 Connect with me
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ttttake)
-[![Resume](https://img.shields.io/badge/Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/zxcmazokdyrak12/zxcmazokdyrak12/blob/main/Max_QA_resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/spookytake/spookytake/blob/main/resume_junior_qa_engineer.pdf)
