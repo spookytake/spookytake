@@ -71,7 +71,7 @@ In my free time I make short PSX-style horror games in Unity.
  
 - **Whistle at Five** · [▶ Play on itch.io](https://spookytake.itch.io/whistle-at-five) — sad PSX horror about two brothers, made in 8 days for Growth Jam #0 (Unity, C#, WebGL)
 - **MAINLINE** · [▶ Play on itch.io](https://spookytake.itch.io/mainline) — first-person horror about a night-shift engineer at an underground junction (Unity, C#, Blender)
-- **The Mandela Catalogue — Fan Game** · [▶ Play on itch.io](https://spookytake.itch.io/) — PSX-style horror (Unity 6, URP, C#)
+- **The Mandela Catalogue — Fan Game** · [▶ Play on itch.io](https://spookytake.itch.io/the-mandela-catalogue) — PSX-style horror (Unity 6, URP, C#)
  
 ### 🧪 QA Experience
  
