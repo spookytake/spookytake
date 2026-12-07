@@ -84,5 +84,5 @@ In my free time I make short PSX-style horror games in Unity.
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ttttake)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://spookytake.itch.io/)
 [![Resume Frontend](https://img.shields.io/badge/Resume-Frontend-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/spookytake/spookytake/blob/main/Max_jun_frontend.pdf)
-[![Resume QA](https://img.shields.io/badge/Resume-QA-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/spookytake/spookytake/blob/main/Max_QA_resume.pdf)
+[![Resume QA](https://img.shields.io/badge/Resume-QA-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/spookytake/spookytake/blob/main/resume_junior_qa_engineer.pdf)
  
